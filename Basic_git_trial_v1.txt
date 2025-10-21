@@ -1,1 +1,3 @@
 Gitの練習を行います。
+- git add
+-git commit
